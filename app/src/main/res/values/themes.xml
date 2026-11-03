@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.AirwaveTV" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:colorAccent">#8B6CFF</item>
+        <item name="android:windowBackground">#08080C</item>
+        <item name="android:navigationBarColor">#08080C</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>
